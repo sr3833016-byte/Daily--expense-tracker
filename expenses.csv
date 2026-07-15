@@ -1,0 +1,28 @@
+Type,Category,Amount
+Income,Salary,25000
+Expense,1500,500
+Expense,food :500,travel:1000
+Expense,4000,3600
+Income,Salary,50000
+Expense,3200,3500
+Expense,7500,8000
+Income,Salary,50000
+Expense,4500,30000
+Income,Salary,60000
+Expense,35000,30000
+Income,Salary,70000
+Expense,food,15000
+Expense,travel,20000
+Income,Salary,35000
+Expense,category,700
+Income,Salary,50000
+Expense,food,65000
+Expense,travel,8000
+Income,Salary,30000
+Expense,food ,1500
+Income,Salary,1500
+Expense,470,500
+Income,Salary,35000
+Expense,food,500
+Expense,travel,1000
+Expense,shopping,800
